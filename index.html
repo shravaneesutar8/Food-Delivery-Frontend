@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍔 Food Delivery</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Delicious Food Delivered To Your Door</h2>
+    <p>Fresh • Fast • Tasty</p>
+    <button onclick="welcome()">Order Now</button>
+</section>
+
+<section id="menu">
+    <h2>Our Menu</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400" alt="Pizza">
+            <h3>Pizza</h3>
+            <p>₹250</p>
+            <button onclick="order('Pizza')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Burger">
+            <h3>Burger</h3>
+            <p>₹150</p>
+            <button onclick="order('Burger')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400" alt="Fries">
+            <h3>Fries</h3>
+            <p>₹100</p>
+            <button onclick="order('Fries')">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<footer id="contact">
+    <h3>Contact Us</h3>
+    <p>Email: food@gmail.com</p>
+    <p>Phone: +91 9876543210</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
